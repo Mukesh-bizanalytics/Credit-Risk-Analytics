@@ -10,7 +10,7 @@ The projects are designed to demonstrate my understanding of credit underwriting
 
 ### Project 1: Irish Personal Loan Credit Assessment
 
-**Status:** In Progress
+**Status:** Completed
 
 **Case type:** Simulated personal loan application
 
